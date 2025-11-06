@@ -1,0 +1,17 @@
+{
+  name Enigma da Sala 47,
+  short_name Sala47,
+  description Um quiz interativo sobre o assassinato cibernético da Sala 47.,
+  start_url index.html,
+  display standalone,
+  background_color #0b0202,
+  theme_color #c70000,
+  orientation portrait,
+  icons [
+    {
+      src icon-512.png,
+      sizes 512x512,
+      type imagepng
+    }
+  ]
+}
